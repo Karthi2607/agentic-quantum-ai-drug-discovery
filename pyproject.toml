@@ -1,0 +1,63 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# pyproject.toml — Phase 1 fixed
+#
+# Bug 18 fix: build-backend was "setuptools.backends.legacy:build"
+# which does not exist in setuptools 68 (confirmed ModuleNotFoundError).
+# Correct value is "setuptools.build_meta".
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[build-system]
+requires      = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name            = "quantum-drug-discovery"
+version         = "0.1.0-alpha"
+description     = "Agentic Quantum-AI Drug Discovery Platform (NSCLC MVP)"
+readme          = "README.md"
+requires-python = ">=3.10"
+license         = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where   = ["."]
+include = [
+  "config*", "data*", "models*", "knowledge_graph*",
+  "quantum*", "agents*", "api*", "dashboard*",
+]
+exclude = ["tests*", "scripts*"]
+
+[tool.ruff]
+line-length    = 100
+target-version = "py311"
+exclude        = [".venv","venv","node_modules","dist","build","__pycache__"]
+
+[tool.ruff.lint]
+select = ["E","F","W","I","N","UP","B","C4","SIM"]
+ignore = ["E501","B008","N803","N806"]
+
+[tool.ruff.lint.isort]
+known-first-party = [
+  "config","data","models","knowledge_graph",
+  "quantum","agents","api","dashboard",
+]
+
+[tool.mypy]
+python_version         = "3.11"
+warn_return_any        = true
+warn_unused_configs    = true
+ignore_missing_imports = true
+exclude                = ["venv/","node_modules/","checkpoints/","scripts/"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths    = ["backend/tests"]
+python_files = ["test_*.py","*_test.py"]
+addopts      = "-v --tb=short"
+
+[tool.coverage.run]
+source = ["config","data","models","knowledge_graph","quantum","agents","api"]
+omit   = ["*/tests/*","*/.venv/*","*/venv/*","scripts/*","checkpoints/*"]
+
+[tool.coverage.report]
+fail_under    = 40
+show_missing  = true

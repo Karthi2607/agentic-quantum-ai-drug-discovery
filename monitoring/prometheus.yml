@@ -1,0 +1,36 @@
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# monitoring/prometheus.yml — Phase 1 fixed
+#
+# Bug 17 fix: Removed redis:6379 and postgres:5432 scrape targets.
+# These are binary TCP ports, not HTTP /metrics endpoints.
+# Prometheus would log "connection refused" or protocol errors every
+# 15 seconds trying to scrape them.
+#
+# To scrape Redis metrics, add redis-exporter as a service.
+# To scrape Postgres metrics, add postgres-exporter as a service.
+# Both are straightforward additions in Phase 2 if needed.
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+global:
+  scrape_interval:     15s
+  evaluation_interval: 15s
+
+scrape_configs:
+
+  # FastAPI backend — exposes /metrics via prometheus-fastapi-instrumentator
+  - job_name: 'qdd-api'
+    static_configs:
+      - targets: ['backend:8000']
+    metrics_path: /metrics
+    scrape_interval: 10s
+
+  # Prometheus self-monitoring
+  - job_name: 'prometheus'
+    static_configs:
+      - targets: ['localhost:9090']
+
+  # Grafana self-monitoring
+  - job_name: 'grafana'
+    static_configs:
+      - targets: ['grafana:3000']
+    metrics_path: /metrics

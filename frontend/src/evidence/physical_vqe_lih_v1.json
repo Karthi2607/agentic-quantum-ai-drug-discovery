@@ -1,0 +1,1930 @@
+{
+  "schema": "qdd_physical_vqe_lih_v1",
+  "pennylane_version": "0.40.0",
+  "numpy_version": "1.26.4",
+  "scipy_version": "1.14.1",
+  "planned_cases": 3,
+  "completed_cases": 3,
+  "passed_cases": 3,
+  "mean_absolute_error_hartree": 9.473903143468002e-15,
+  "max_absolute_error_hartree": 2.5757174171303632e-14,
+  "results": [
+    {
+      "molecule": "LiH",
+      "bond_length_angstrom": 1.2,
+      "bond_length_bohr": 2.267671349550924,
+      "basis": "sto-3g",
+      "total_electrons": 4,
+      "active_electrons": 2,
+      "active_orbitals": 4,
+      "qubits": 8,
+      "mapping": "jordan_wigner",
+      "chemistry_backend": "dhf",
+      "quantum_backend": "default.qubit",
+      "ansatz": "particle_conserving_excitation_gates",
+      "initialization": "zero_then_previous_layer",
+      "physical_energy": true,
+      "hardware_execution": false,
+      "energy_unit": "hartree",
+      "exact_sector_indices": [
+        3,
+        6,
+        9,
+        12,
+        18,
+        24,
+        33,
+        36,
+        48,
+        66,
+        72,
+        96,
+        129,
+        132,
+        144,
+        192
+      ],
+      "sector_dimension": 16,
+      "sector_coupling_max": 0.0,
+      "hermiticity_error": 0.0,
+      "hamiltonian_terms": [
+        {
+          "coefficient": -6.74336639953869,
+          "operator": "I()"
+        },
+        {
+          "coefficient": -0.10859096518047598,
+          "operator": "Z(0)"
+        },
+        {
+          "coefficient": -0.10859096518047599,
+          "operator": "Z(1)"
+        },
+        {
+          "coefficient": 0.12871919591002792,
+          "operator": "Z(0) @ Z(1)"
+        },
+        {
+          "coefficient": 0.0036372608592653713,
+          "operator": "Y(0) @ Z(1) @ Y(2)"
+        },
+        {
+          "coefficient": 0.0036372608592653713,
+          "operator": "X(0) @ Z(1) @ X(2)"
+        },
+        {
+          "coefficient": -0.2702004570694026,
+          "operator": "Z(2)"
+        },
+        {
+          "coefficient": 0.056871748729803204,
+          "operator": "Z(0) @ Z(2)"
+        },
+        {
+          "coefficient": 0.010584245965626814,
+          "operator": "Y(0) @ Y(2)"
+        },
+        {
+          "coefficient": 0.010584245965626814,
+          "operator": "X(0) @ X(2)"
+        },
+        {
+          "coefficient": 0.059418018395440336,
+          "operator": "Z(1) @ Z(2)"
+        },
+        {
+          "coefficient": 0.003637260859265373,
+          "operator": "Y(1) @ Z(2) @ Y(3)"
+        },
+        {
+          "coefficient": 0.010584245965626814,
+          "operator": "Z(0) @ Y(1) @ Z(2) @ Y(3)"
+        },
+        {
+          "coefficient": 0.003637260859265373,
+          "operator": "X(1) @ Z(2) @ X(3)"
+        },
+        {
+          "coefficient": 0.010584245965626814,
+          "operator": "Z(0) @ X(1) @ Z(2) @ X(3)"
+        },
+        {
+          "coefficient": 0.002546269665637128,
+          "operator": "Y(0) @ X(1) @ X(2) @ Y(3)"
+        },
+        {
+          "coefficient": -0.002546269665637128,
+          "operator": "Y(0) @ Y(1) @ X(2) @ X(3)"
+        },
+        {
+          "coefficient": -0.002546269665637128,
+          "operator": "X(0) @ X(1) @ Y(2) @ Y(3)"
+        },
+        {
+          "coefficient": 0.002546269665637128,
+          "operator": "X(0) @ Y(1) @ Y(2) @ X(3)"
+        },
+        {
+          "coefficient": -0.27020045706940254,
+          "operator": "Z(3)"
+        },
+        {
+          "coefficient": 0.059418018395440336,
+          "operator": "Z(0) @ Z(3)"
+        },
+        {
+          "coefficient": -0.0004978938993450194,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(3)"
+        },
+        {
+          "coefficient": -0.0004978938993450194,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(3)"
+        },
+        {
+          "coefficient": 0.056871748729803204,
+          "operator": "Z(1) @ Z(3)"
+        },
+        {
+          "coefficient": -0.0004978938993450194,
+          "operator": "Y(1) @ Y(3)"
+        },
+        {
+          "coefficient": -0.0004978938993450194,
+          "operator": "X(1) @ X(3)"
+        },
+        {
+          "coefficient": 0.0849867545567726,
+          "operator": "Z(2) @ Z(3)"
+        },
+        {
+          "coefficient": -0.2864867095321271,
+          "operator": "Z(4)"
+        },
+        {
+          "coefficient": 0.06615260127638736,
+          "operator": "Z(0) @ Z(4)"
+        },
+        {
+          "coefficient": 0.004268529633362872,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(4)"
+        },
+        {
+          "coefficient": 0.004268529633362872,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(4)"
+        },
+        {
+          "coefficient": 0.07260622577310917,
+          "operator": "Z(1) @ Z(4)"
+        },
+        {
+          "coefficient": -0.0005460905409057583,
+          "operator": "Y(1) @ Z(2) @ Y(3) @ Z(4)"
+        },
+        {
+          "coefficient": -0.0005460905409057583,
+          "operator": "X(1) @ Z(2) @ X(3) @ Z(4)"
+        },
+        {
+          "coefficient": 0.06023071491020909,
+          "operator": "Z(2) @ Z(4)"
+        },
+        {
+          "coefficient": 0.07066427051145469,
+          "operator": "Z(3) @ Z(4)"
+        },
+        {
+          "coefficient": 0.0064536244967218085,
+          "operator": "Y(0) @ X(1) @ X(4) @ Y(5)"
+        },
+        {
+          "coefficient": -0.0064536244967218085,
+          "operator": "Y(0) @ Y(1) @ X(4) @ X(5)"
+        },
+        {
+          "coefficient": -0.0064536244967218085,
+          "operator": "X(0) @ X(1) @ Y(4) @ Y(5)"
+        },
+        {
+          "coefficient": 0.0064536244967218085,
+          "operator": "X(0) @ Y(1) @ Y(4) @ X(5)"
+        },
+        {
+          "coefficient": 0.004814620174268629,
+          "operator": "Y(0) @ Z(1) @ Z(2) @ X(3) @ X(4) @ Y(5)"
+        },
+        {
+          "coefficient": -0.004814620174268629,
+          "operator": "Y(0) @ Z(1) @ Z(2) @ Y(3) @ X(4) @ X(5)"
+        },
+        {
+          "coefficient": -0.004814620174268629,
+          "operator": "X(0) @ Z(1) @ Z(2) @ X(3) @ Y(4) @ Y(5)"
+        },
+        {
+          "coefficient": 0.004814620174268629,
+          "operator": "X(0) @ Z(1) @ Z(2) @ Y(3) @ Y(4) @ X(5)"
+        },
+        {
+          "coefficient": -0.28648670953212707,
+          "operator": "Z(5)"
+        },
+        {
+          "coefficient": 0.07260622577310917,
+          "operator": "Z(0) @ Z(5)"
+        },
+        {
+          "coefficient": -0.0005460905409057583,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(5)"
+        },
+        {
+          "coefficient": -0.0005460905409057583,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(5)"
+        },
+        {
+          "coefficient": 0.06615260127638736,
+          "operator": "Z(1) @ Z(5)"
+        },
+        {
+          "coefficient": -0.00481462017426863,
+          "operator": "Y(1) @ X(2) @ X(4) @ Y(5)"
+        },
+        {
+          "coefficient": -0.00481462017426863,
+          "operator": "Y(1) @ Y(2) @ Y(4) @ Y(5)"
+        },
+        {
+          "coefficient": -0.00481462017426863,
+          "operator": "X(1) @ X(2) @ X(4) @ X(5)"
+        },
+        {
+          "coefficient": -0.00481462017426863,
+          "operator": "X(1) @ Y(2) @ Y(4) @ X(5)"
+        },
+        {
+          "coefficient": 0.004268529633362872,
+          "operator": "Y(1) @ Z(2) @ Y(3) @ Z(5)"
+        },
+        {
+          "coefficient": 0.004268529633362872,
+          "operator": "X(1) @ Z(2) @ X(3) @ Z(5)"
+        },
+        {
+          "coefficient": 0.010433555601245589,
+          "operator": "Y(2) @ X(3) @ X(4) @ Y(5)"
+        },
+        {
+          "coefficient": -0.010433555601245589,
+          "operator": "Y(2) @ Y(3) @ X(4) @ X(5)"
+        },
+        {
+          "coefficient": -0.010433555601245589,
+          "operator": "X(2) @ X(3) @ Y(4) @ Y(5)"
+        },
+        {
+          "coefficient": 0.010433555601245589,
+          "operator": "X(2) @ Y(3) @ Y(4) @ X(5)"
+        },
+        {
+          "coefficient": 0.07066427051145469,
+          "operator": "Z(2) @ Z(5)"
+        },
+        {
+          "coefficient": 0.06023071491020909,
+          "operator": "Z(3) @ Z(5)"
+        },
+        {
+          "coefficient": 0.07823636352122482,
+          "operator": "Z(4) @ Z(5)"
+        },
+        {
+          "coefficient": -0.2864867095322334,
+          "operator": "Z(6)"
+        },
+        {
+          "coefficient": 0.06615260127641802,
+          "operator": "Z(0) @ Z(6)"
+        },
+        {
+          "coefficient": 0.004268529633364847,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(6)"
+        },
+        {
+          "coefficient": 0.004268529633364847,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(6)"
+        },
+        {
+          "coefficient": 0.07260622577314281,
+          "operator": "Z(1) @ Z(6)"
+        },
+        {
+          "coefficient": -0.0005460905409060135,
+          "operator": "Y(1) @ Z(2) @ Y(3) @ Z(6)"
+        },
+        {
+          "coefficient": -0.0005460905409060135,
+          "operator": "X(1) @ Z(2) @ X(3) @ Z(6)"
+        },
+        {
+          "coefficient": 0.06023071491023703,
+          "operator": "Z(2) @ Z(6)"
+        },
+        {
+          "coefficient": 0.07066427051148745,
+          "operator": "Z(3) @ Z(6)"
+        },
+        {
+          "coefficient": 0.06558451169149111,
+          "operator": "Z(4) @ Z(6)"
+        },
+        {
+          "coefficient": 0.06980179563474777,
+          "operator": "Z(5) @ Z(6)"
+        },
+        {
+          "coefficient": 0.006453624496724799,
+          "operator": "Y(0) @ X(1) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.006453624496724799,
+          "operator": "Y(0) @ Y(1) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.006453624496724799,
+          "operator": "X(0) @ X(1) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": 0.006453624496724799,
+          "operator": "X(0) @ Y(1) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": 0.00481462017427086,
+          "operator": "Y(0) @ Z(1) @ Z(2) @ X(3) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.00481462017427086,
+          "operator": "Y(0) @ Z(1) @ Z(2) @ Y(3) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.00481462017427086,
+          "operator": "X(0) @ Z(1) @ Z(2) @ X(3) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": 0.00481462017427086,
+          "operator": "X(0) @ Z(1) @ Z(2) @ Y(3) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.28648670953223343,
+          "operator": "Z(7)"
+        },
+        {
+          "coefficient": 0.07260622577314281,
+          "operator": "Z(0) @ Z(7)"
+        },
+        {
+          "coefficient": -0.0005460905409060135,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(7)"
+        },
+        {
+          "coefficient": -0.0005460905409060135,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(7)"
+        },
+        {
+          "coefficient": 0.06615260127641802,
+          "operator": "Z(1) @ Z(7)"
+        },
+        {
+          "coefficient": -0.00481462017427086,
+          "operator": "Y(1) @ X(2) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.00481462017427086,
+          "operator": "Y(1) @ Y(2) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.00481462017427086,
+          "operator": "X(1) @ X(2) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.00481462017427086,
+          "operator": "X(1) @ Y(2) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": 0.004268529633364847,
+          "operator": "Y(1) @ Z(2) @ Y(3) @ Z(7)"
+        },
+        {
+          "coefficient": 0.004268529633364847,
+          "operator": "X(1) @ Z(2) @ X(3) @ Z(7)"
+        },
+        {
+          "coefficient": 0.010433555601250422,
+          "operator": "Y(2) @ X(3) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.010433555601250422,
+          "operator": "Y(2) @ Y(3) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.010433555601250422,
+          "operator": "X(2) @ X(3) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": 0.010433555601250422,
+          "operator": "X(2) @ Y(3) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": 0.07066427051148745,
+          "operator": "Z(2) @ Z(7)"
+        },
+        {
+          "coefficient": 0.06023071491023703,
+          "operator": "Z(3) @ Z(7)"
+        },
+        {
+          "coefficient": 0.004217283943256653,
+          "operator": "Y(4) @ X(5) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.004217283943256653,
+          "operator": "Y(4) @ Y(5) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.004217283943256653,
+          "operator": "X(4) @ X(5) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": 0.004217283943256653,
+          "operator": "X(4) @ Y(5) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": 0.06980179563474777,
+          "operator": "Z(4) @ Z(7)"
+        },
+        {
+          "coefficient": 0.06558451169149111,
+          "operator": "Z(5) @ Z(7)"
+        },
+        {
+          "coefficient": 0.07823636352129731,
+          "operator": "Z(6) @ Z(7)"
+        }
+      ],
+      "single_excitations": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "double_excitations": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          6,
+          7
+        ]
+      ],
+      "hartree_fock_energy": -7.835615830045291,
+      "exact_ground_state_energy": -7.8376711514190855,
+      "vqe_ground_state_energy": -7.837671151419083,
+      "absolute_error_hartree": 2.6645352591003757e-15,
+      "chemical_accuracy_threshold": 0.0016,
+      "chemical_accuracy_pass": true,
+      "selected_layers": 1,
+      "selected_parameters": 15,
+      "vqe_runtime_seconds": 0.7357655429987062,
+      "total_runtime_seconds": 1.8965910090009857,
+      "optimization_attempts": [
+        {
+          "layers": 1,
+          "parameters": 15,
+          "initial_energy_hartree": -7.835615830045291,
+          "energy_hartree": -7.837671151419083,
+          "absolute_error_hartree": 2.6645352591003757e-15,
+          "chemical_accuracy_pass": true,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+          "optimizer_iterations": 8,
+          "objective_evaluations": 10,
+          "state_norm": 0.9999999999999996,
+          "state_sector_leakage": 0.0,
+          "energy_reconstruction_error": 0.0,
+          "optimal_parameters": [
+            0.021951167381973,
+            0.0,
+            0.0,
+            -0.02195116738197293,
+            0.0,
+            0.0,
+            0.022280267589964663,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.07508127411853316,
+            0.0,
+            0.0,
+            0.07513423489556703
+          ],
+          "optimization_history": [
+            {
+              "evaluation": 1,
+              "energy_hartree": -7.835615830045291,
+              "gradient_norm": 0.03790135142699973
+            },
+            {
+              "evaluation": 2,
+              "energy_hartree": -7.705918081602998,
+              "gradient_norm": 0.27175200219638473
+            },
+            {
+              "evaluation": 3,
+              "energy_hartree": -7.837609116596023,
+              "gradient_norm": 0.004537492347060307
+            },
+            {
+              "evaluation": 4,
+              "energy_hartree": -7.837648228583734,
+              "gradient_norm": 0.0019780953823087762
+            },
+            {
+              "evaluation": 5,
+              "energy_hartree": -7.837662876120004,
+              "gradient_norm": 0.0013529867419721064
+            },
+            {
+              "evaluation": 6,
+              "energy_hartree": -7.837670999308084,
+              "gradient_norm": 0.00033102998333594435
+            },
+            {
+              "evaluation": 7,
+              "energy_hartree": -7.837671087120269,
+              "gradient_norm": 0.00021968598279821684
+            },
+            {
+              "evaluation": 8,
+              "energy_hartree": -7.837671151041343,
+              "gradient_norm": 1.491298685470309e-05
+            },
+            {
+              "evaluation": 9,
+              "energy_hartree": -7.837671151407686,
+              "gradient_norm": 2.618057395352945e-06
+            },
+            {
+              "evaluation": 10,
+              "energy_hartree": -7.837671151419083,
+              "gradient_norm": 2.4132214881946348e-08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "molecule": "LiH",
+      "bond_length_angstrom": 1.6,
+      "bond_length_bohr": 3.0235617994012327,
+      "basis": "sto-3g",
+      "total_electrons": 4,
+      "active_electrons": 2,
+      "active_orbitals": 4,
+      "qubits": 8,
+      "mapping": "jordan_wigner",
+      "chemistry_backend": "dhf",
+      "quantum_backend": "default.qubit",
+      "ansatz": "particle_conserving_excitation_gates",
+      "initialization": "zero_then_previous_layer",
+      "physical_energy": true,
+      "hardware_execution": false,
+      "energy_unit": "hartree",
+      "exact_sector_indices": [
+        3,
+        6,
+        9,
+        12,
+        18,
+        24,
+        33,
+        36,
+        48,
+        66,
+        72,
+        96,
+        129,
+        132,
+        144,
+        192
+      ],
+      "sector_dimension": 16,
+      "sector_coupling_max": 1.734723475976807e-18,
+      "hermiticity_error": 0.0,
+      "hamiltonian_terms": [
+        {
+          "coefficient": -6.7482437006595015,
+          "operator": "I()"
+        },
+        {
+          "coefficient": -0.10253601438279844,
+          "operator": "Z(0)"
+        },
+        {
+          "coefficient": -0.10253601438279838,
+          "operator": "Z(1)"
+        },
+        {
+          "coefficient": 0.12182773463523111,
+          "operator": "Z(0) @ Z(1)"
+        },
+        {
+          "coefficient": 0.010144985929295847,
+          "operator": "Y(0) @ Z(1) @ Y(2)"
+        },
+        {
+          "coefficient": 0.010144985929295847,
+          "operator": "X(0) @ Z(1) @ X(2)"
+        },
+        {
+          "coefficient": -0.2763927431469919,
+          "operator": "Z(2)"
+        },
+        {
+          "coefficient": 0.052636508936537665,
+          "operator": "Z(0) @ Z(2)"
+        },
+        {
+          "coefficient": 0.01214489317385816,
+          "operator": "Y(0) @ Y(2)"
+        },
+        {
+          "coefficient": 0.01214489317385816,
+          "operator": "X(0) @ X(2)"
+        },
+        {
+          "coefficient": 0.055902502321096156,
+          "operator": "Z(1) @ Z(2)"
+        },
+        {
+          "coefficient": 0.010144985929295856,
+          "operator": "Y(1) @ Z(2) @ Y(3)"
+        },
+        {
+          "coefficient": 0.01214489317385816,
+          "operator": "Z(0) @ Y(1) @ Z(2) @ Y(3)"
+        },
+        {
+          "coefficient": 0.010144985929295856,
+          "operator": "X(1) @ Z(2) @ X(3)"
+        },
+        {
+          "coefficient": 0.01214489317385816,
+          "operator": "Z(0) @ X(1) @ Z(2) @ X(3)"
+        },
+        {
+          "coefficient": 0.0032659933845584923,
+          "operator": "Y(0) @ X(1) @ X(2) @ Y(3)"
+        },
+        {
+          "coefficient": -0.0032659933845584923,
+          "operator": "Y(0) @ Y(1) @ X(2) @ X(3)"
+        },
+        {
+          "coefficient": -0.0032659933845584923,
+          "operator": "X(0) @ X(1) @ Y(2) @ Y(3)"
+        },
+        {
+          "coefficient": 0.0032659933845584923,
+          "operator": "X(0) @ Y(1) @ Y(2) @ X(3)"
+        },
+        {
+          "coefficient": -0.27639274314699197,
+          "operator": "Z(3)"
+        },
+        {
+          "coefficient": 0.055902502321096156,
+          "operator": "Z(0) @ Z(3)"
+        },
+        {
+          "coefficient": -0.0018710404370027593,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(3)"
+        },
+        {
+          "coefficient": -0.0018710404370027593,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(3)"
+        },
+        {
+          "coefficient": 0.052636508936537665,
+          "operator": "Z(1) @ Z(3)"
+        },
+        {
+          "coefficient": -0.0018710404370027593,
+          "operator": "Y(1) @ Y(3)"
+        },
+        {
+          "coefficient": -0.0018710404370027593,
+          "operator": "X(1) @ X(3)"
+        },
+        {
+          "coefficient": 0.0844705541309402,
+          "operator": "Z(2) @ Z(3)"
+        },
+        {
+          "coefficient": -0.29703972153402614,
+          "operator": "Z(4)"
+        },
+        {
+          "coefficient": 0.06168719773104501,
+          "operator": "Z(0) @ Z(4)"
+        },
+        {
+          "coefficient": 0.003377347843719606,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(4)"
+        },
+        {
+          "coefficient": 0.003377347843719606,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(4)"
+        },
+        {
+          "coefficient": 0.06754286482224514,
+          "operator": "Z(1) @ Z(4)"
+        },
+        {
+          "coefficient": -0.0014418742170249031,
+          "operator": "Y(1) @ Z(2) @ Y(3) @ Z(4)"
+        },
+        {
+          "coefficient": -0.0014418742170249031,
+          "operator": "X(1) @ Z(2) @ X(3) @ Z(4)"
+        },
+        {
+          "coefficient": 0.06017865158397778,
+          "operator": "Z(2) @ Z(4)"
+        },
+        {
+          "coefficient": 0.07049782399870352,
+          "operator": "Z(3) @ Z(4)"
+        },
+        {
+          "coefficient": 0.005855667091200131,
+          "operator": "Y(0) @ X(1) @ X(4) @ Y(5)"
+        },
+        {
+          "coefficient": -0.005855667091200131,
+          "operator": "Y(0) @ Y(1) @ X(4) @ X(5)"
+        },
+        {
+          "coefficient": -0.005855667091200131,
+          "operator": "X(0) @ X(1) @ Y(4) @ Y(5)"
+        },
+        {
+          "coefficient": 0.005855667091200131,
+          "operator": "X(0) @ Y(1) @ Y(4) @ X(5)"
+        },
+        {
+          "coefficient": 0.004819222060744508,
+          "operator": "Y(0) @ Z(1) @ Z(2) @ X(3) @ X(4) @ Y(5)"
+        },
+        {
+          "coefficient": -0.004819222060744508,
+          "operator": "Y(0) @ Z(1) @ Z(2) @ Y(3) @ X(4) @ X(5)"
+        },
+        {
+          "coefficient": -0.004819222060744508,
+          "operator": "X(0) @ Z(1) @ Z(2) @ X(3) @ Y(4) @ Y(5)"
+        },
+        {
+          "coefficient": 0.004819222060744508,
+          "operator": "X(0) @ Z(1) @ Z(2) @ Y(3) @ Y(4) @ X(5)"
+        },
+        {
+          "coefficient": -0.2970397215340262,
+          "operator": "Z(5)"
+        },
+        {
+          "coefficient": 0.06754286482224514,
+          "operator": "Z(0) @ Z(5)"
+        },
+        {
+          "coefficient": -0.0014418742170249031,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(5)"
+        },
+        {
+          "coefficient": -0.0014418742170249031,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(5)"
+        },
+        {
+          "coefficient": 0.06168719773104501,
+          "operator": "Z(1) @ Z(5)"
+        },
+        {
+          "coefficient": -0.004819222060744509,
+          "operator": "Y(1) @ X(2) @ X(4) @ Y(5)"
+        },
+        {
+          "coefficient": -0.004819222060744509,
+          "operator": "Y(1) @ Y(2) @ Y(4) @ Y(5)"
+        },
+        {
+          "coefficient": -0.004819222060744509,
+          "operator": "X(1) @ X(2) @ X(4) @ X(5)"
+        },
+        {
+          "coefficient": -0.004819222060744509,
+          "operator": "X(1) @ Y(2) @ Y(4) @ X(5)"
+        },
+        {
+          "coefficient": 0.003377347843719606,
+          "operator": "Y(1) @ Z(2) @ Y(3) @ Z(5)"
+        },
+        {
+          "coefficient": 0.003377347843719606,
+          "operator": "X(1) @ Z(2) @ X(3) @ Z(5)"
+        },
+        {
+          "coefficient": 0.010319172414725741,
+          "operator": "Y(2) @ X(3) @ X(4) @ Y(5)"
+        },
+        {
+          "coefficient": -0.010319172414725741,
+          "operator": "Y(2) @ Y(3) @ X(4) @ X(5)"
+        },
+        {
+          "coefficient": -0.010319172414725741,
+          "operator": "X(2) @ X(3) @ Y(4) @ Y(5)"
+        },
+        {
+          "coefficient": 0.010319172414725741,
+          "operator": "X(2) @ Y(3) @ Y(4) @ X(5)"
+        },
+        {
+          "coefficient": 0.07049782399870352,
+          "operator": "Z(2) @ Z(5)"
+        },
+        {
+          "coefficient": 0.06017865158397778,
+          "operator": "Z(3) @ Z(5)"
+        },
+        {
+          "coefficient": 0.07823636352122484,
+          "operator": "Z(4) @ Z(5)"
+        },
+        {
+          "coefficient": -0.2970397215341366,
+          "operator": "Z(6)"
+        },
+        {
+          "coefficient": 0.06168719773107344,
+          "operator": "Z(0) @ Z(6)"
+        },
+        {
+          "coefficient": 0.0033773478437211647,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(6)"
+        },
+        {
+          "coefficient": 0.0033773478437211647,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(6)"
+        },
+        {
+          "coefficient": 0.06754286482227627,
+          "operator": "Z(1) @ Z(6)"
+        },
+        {
+          "coefficient": -0.001441874217025566,
+          "operator": "Y(1) @ Z(2) @ Y(3) @ Z(6)"
+        },
+        {
+          "coefficient": -0.001441874217025566,
+          "operator": "X(1) @ Z(2) @ X(3) @ Z(6)"
+        },
+        {
+          "coefficient": 0.06017865158400554,
+          "operator": "Z(2) @ Z(6)"
+        },
+        {
+          "coefficient": 0.07049782399873603,
+          "operator": "Z(3) @ Z(6)"
+        },
+        {
+          "coefficient": 0.06558451169149097,
+          "operator": "Z(4) @ Z(6)"
+        },
+        {
+          "coefficient": 0.06980179563474762,
+          "operator": "Z(5) @ Z(6)"
+        },
+        {
+          "coefficient": 0.005855667091202827,
+          "operator": "Y(0) @ X(1) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.005855667091202827,
+          "operator": "Y(0) @ Y(1) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.005855667091202827,
+          "operator": "X(0) @ X(1) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": 0.005855667091202827,
+          "operator": "X(0) @ Y(1) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": 0.004819222060746731,
+          "operator": "Y(0) @ Z(1) @ Z(2) @ X(3) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.004819222060746731,
+          "operator": "Y(0) @ Z(1) @ Z(2) @ Y(3) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.004819222060746731,
+          "operator": "X(0) @ Z(1) @ Z(2) @ X(3) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": 0.004819222060746731,
+          "operator": "X(0) @ Z(1) @ Z(2) @ Y(3) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.2970397215341366,
+          "operator": "Z(7)"
+        },
+        {
+          "coefficient": 0.06754286482227627,
+          "operator": "Z(0) @ Z(7)"
+        },
+        {
+          "coefficient": -0.001441874217025566,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(7)"
+        },
+        {
+          "coefficient": -0.001441874217025566,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(7)"
+        },
+        {
+          "coefficient": 0.06168719773107344,
+          "operator": "Z(1) @ Z(7)"
+        },
+        {
+          "coefficient": -0.004819222060746731,
+          "operator": "Y(1) @ X(2) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.004819222060746731,
+          "operator": "Y(1) @ Y(2) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.004819222060746731,
+          "operator": "X(1) @ X(2) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.004819222060746731,
+          "operator": "X(1) @ Y(2) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": 0.0033773478437211647,
+          "operator": "Y(1) @ Z(2) @ Y(3) @ Z(7)"
+        },
+        {
+          "coefficient": 0.0033773478437211647,
+          "operator": "X(1) @ Z(2) @ X(3) @ Z(7)"
+        },
+        {
+          "coefficient": 0.010319172414730494,
+          "operator": "Y(2) @ X(3) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.010319172414730494,
+          "operator": "Y(2) @ Y(3) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.010319172414730494,
+          "operator": "X(2) @ X(3) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": 0.010319172414730494,
+          "operator": "X(2) @ Y(3) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": 0.07049782399873603,
+          "operator": "Z(2) @ Z(7)"
+        },
+        {
+          "coefficient": 0.06017865158400554,
+          "operator": "Z(3) @ Z(7)"
+        },
+        {
+          "coefficient": 0.004217283943256645,
+          "operator": "Y(4) @ X(5) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.004217283943256645,
+          "operator": "Y(4) @ Y(5) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.004217283943256645,
+          "operator": "X(4) @ X(5) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": 0.004217283943256645,
+          "operator": "X(4) @ Y(5) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": 0.06980179563474762,
+          "operator": "Z(4) @ Z(7)"
+        },
+        {
+          "coefficient": 0.06558451169149097,
+          "operator": "Z(5) @ Z(7)"
+        },
+        {
+          "coefficient": 0.07823636352129695,
+          "operator": "Z(6) @ Z(7)"
+        }
+      ],
+      "single_excitations": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "double_excitations": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          6,
+          7
+        ]
+      ],
+      "hartree_fock_energy": -7.861864784260745,
+      "exact_ground_state_energy": -7.863681639169209,
+      "vqe_ground_state_energy": -7.863681639169209,
+      "absolute_error_hartree": 0.0,
+      "chemical_accuracy_threshold": 0.0016,
+      "chemical_accuracy_pass": true,
+      "selected_layers": 1,
+      "selected_parameters": 15,
+      "vqe_runtime_seconds": 0.5713400639997417,
+      "total_runtime_seconds": 1.5733008989991504,
+      "optimization_attempts": [
+        {
+          "layers": 1,
+          "parameters": 15,
+          "initial_energy_hartree": -7.861864784260745,
+          "energy_hartree": -7.863681639169209,
+          "absolute_error_hartree": 0.0,
+          "chemical_accuracy_pass": true,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+          "optimizer_iterations": 8,
+          "objective_evaluations": 10,
+          "state_norm": 1.0000000000000002,
+          "state_sector_leakage": 0.0,
+          "energy_reconstruction_error": 0.0,
+          "optimal_parameters": [
+            0.02705756724706333,
+            0.0,
+            0.0,
+            -0.027057567247063118,
+            0.0,
+            0.0,
+            0.033941576289983004,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.06792334130171745,
+            0.0,
+            0.0,
+            0.06796256039645245
+          ],
+          "optimization_history": [
+            {
+              "evaluation": 1,
+              "energy_hartree": -7.861864784260745,
+              "gradient_norm": 0.03560772656689891
+            },
+            {
+              "evaluation": 2,
+              "energy_hartree": -7.729165085029266,
+              "gradient_norm": 0.2744290875953472
+            },
+            {
+              "evaluation": 3,
+              "energy_hartree": -7.863609952013882,
+              "gradient_norm": 0.004248693254020321
+            },
+            {
+              "evaluation": 4,
+              "energy_hartree": -7.863647327736592,
+              "gradient_norm": 0.0023252042491258714
+            },
+            {
+              "evaluation": 5,
+              "energy_hartree": -7.863671380521854,
+              "gradient_norm": 0.0015863875464016428
+            },
+            {
+              "evaluation": 6,
+              "energy_hartree": -7.863681293749264,
+              "gradient_norm": 0.0005061744282605499
+            },
+            {
+              "evaluation": 7,
+              "energy_hartree": -7.863681420594441,
+              "gradient_norm": 0.00039261729139224117
+            },
+            {
+              "evaluation": 8,
+              "energy_hartree": -7.8636816384449455,
+              "gradient_norm": 2.013798544842497e-05
+            },
+            {
+              "evaluation": 9,
+              "energy_hartree": -7.863681639146667,
+              "gradient_norm": 3.66139869776312e-06
+            },
+            {
+              "evaluation": 10,
+              "energy_hartree": -7.863681639169209,
+              "gradient_norm": 1.6533066275471666e-08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "molecule": "LiH",
+      "bond_length_angstrom": 2.5,
+      "bond_length_bohr": 4.724315311564426,
+      "basis": "sto-3g",
+      "total_electrons": 4,
+      "active_electrons": 2,
+      "active_orbitals": 4,
+      "qubits": 8,
+      "mapping": "jordan_wigner",
+      "chemistry_backend": "dhf",
+      "quantum_backend": "default.qubit",
+      "ansatz": "particle_conserving_excitation_gates",
+      "initialization": "zero_then_previous_layer",
+      "physical_energy": true,
+      "hardware_execution": false,
+      "energy_unit": "hartree",
+      "exact_sector_indices": [
+        3,
+        6,
+        9,
+        12,
+        18,
+        24,
+        33,
+        36,
+        48,
+        66,
+        72,
+        96,
+        129,
+        132,
+        144,
+        192
+      ],
+      "sector_dimension": 16,
+      "sector_coupling_max": 3.469446951953614e-18,
+      "hermiticity_error": 0.0,
+      "hamiltonian_terms": [
+        {
+          "coefficient": -6.696420385543039,
+          "operator": "I()"
+        },
+        {
+          "coefficient": -0.10710788276997141,
+          "operator": "Z(0)"
+        },
+        {
+          "coefficient": -0.1071078827699714,
+          "operator": "Z(1)"
+        },
+        {
+          "coefficient": 0.1072194784158472,
+          "operator": "Z(0) @ Z(1)"
+        },
+        {
+          "coefficient": -0.03248456925868914,
+          "operator": "Y(0) @ Z(1) @ Y(2)"
+        },
+        {
+          "coefficient": -0.03248456925868914,
+          "operator": "X(0) @ Z(1) @ X(2)"
+        },
+        {
+          "coefficient": -0.26919275742292303,
+          "operator": "Z(2)"
+        },
+        {
+          "coefficient": 0.04517069938706419,
+          "operator": "Z(0) @ Z(2)"
+        },
+        {
+          "coefficient": -0.017441511126470136,
+          "operator": "Y(0) @ Y(2)"
+        },
+        {
+          "coefficient": -0.017441511126470136,
+          "operator": "X(0) @ X(2)"
+        },
+        {
+          "coefficient": 0.05325328342863586,
+          "operator": "Z(1) @ Z(2)"
+        },
+        {
+          "coefficient": -0.03248456925868914,
+          "operator": "Y(1) @ Z(2) @ Y(3)"
+        },
+        {
+          "coefficient": -0.017441511126470136,
+          "operator": "Z(0) @ Y(1) @ Z(2) @ Y(3)"
+        },
+        {
+          "coefficient": -0.03248456925868914,
+          "operator": "X(1) @ Z(2) @ X(3)"
+        },
+        {
+          "coefficient": -0.017441511126470136,
+          "operator": "Z(0) @ X(1) @ Z(2) @ X(3)"
+        },
+        {
+          "coefficient": 0.008082584041571675,
+          "operator": "Y(0) @ X(1) @ X(2) @ Y(3)"
+        },
+        {
+          "coefficient": -0.008082584041571675,
+          "operator": "Y(0) @ Y(1) @ X(2) @ X(3)"
+        },
+        {
+          "coefficient": -0.008082584041571675,
+          "operator": "X(0) @ X(1) @ Y(2) @ Y(3)"
+        },
+        {
+          "coefficient": 0.008082584041571675,
+          "operator": "X(0) @ Y(1) @ Y(2) @ X(3)"
+        },
+        {
+          "coefficient": -0.2691927574229231,
+          "operator": "Z(3)"
+        },
+        {
+          "coefficient": 0.05325328342863586,
+          "operator": "Z(0) @ Z(3)"
+        },
+        {
+          "coefficient": 0.004510904649856212,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(3)"
+        },
+        {
+          "coefficient": 0.004510904649856212,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(3)"
+        },
+        {
+          "coefficient": 0.04517069938706419,
+          "operator": "Z(1) @ Z(3)"
+        },
+        {
+          "coefficient": 0.004510904649856212,
+          "operator": "Y(1) @ Y(3)"
+        },
+        {
+          "coefficient": 0.004510904649856212,
+          "operator": "X(1) @ X(3)"
+        },
+        {
+          "coefficient": 0.07943786651755928,
+          "operator": "Z(2) @ Z(3)"
+        },
+        {
+          "coefficient": -0.30932886097284645,
+          "operator": "Z(4)"
+        },
+        {
+          "coefficient": 0.05252459609532428,
+          "operator": "Z(0) @ Z(4)"
+        },
+        {
+          "coefficient": -7.209731908714182e-05,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(4)"
+        },
+        {
+          "coefficient": -7.209731908714182e-05,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(4)"
+        },
+        {
+          "coefficient": 0.05773690687062463,
+          "operator": "Z(1) @ Z(4)"
+        },
+        {
+          "coefficient": 0.005338174251381913,
+          "operator": "Y(1) @ Z(2) @ Y(3) @ Z(4)"
+        },
+        {
+          "coefficient": 0.005338174251381913,
+          "operator": "X(1) @ Z(2) @ X(3) @ Z(4)"
+        },
+        {
+          "coefficient": 0.05871323781822897,
+          "operator": "Z(2) @ Z(4)"
+        },
+        {
+          "coefficient": 0.069042552461387,
+          "operator": "Z(3) @ Z(4)"
+        },
+        {
+          "coefficient": 0.005212310775300345,
+          "operator": "Y(0) @ X(1) @ X(4) @ Y(5)"
+        },
+        {
+          "coefficient": -0.005212310775300345,
+          "operator": "Y(0) @ Y(1) @ X(4) @ X(5)"
+        },
+        {
+          "coefficient": -0.005212310775300345,
+          "operator": "X(0) @ X(1) @ Y(4) @ Y(5)"
+        },
+        {
+          "coefficient": 0.005212310775300345,
+          "operator": "X(0) @ Y(1) @ Y(4) @ X(5)"
+        },
+        {
+          "coefficient": -0.005410271570469055,
+          "operator": "Y(0) @ Z(1) @ Z(2) @ X(3) @ X(4) @ Y(5)"
+        },
+        {
+          "coefficient": 0.005410271570469055,
+          "operator": "Y(0) @ Z(1) @ Z(2) @ Y(3) @ X(4) @ X(5)"
+        },
+        {
+          "coefficient": 0.005410271570469055,
+          "operator": "X(0) @ Z(1) @ Z(2) @ X(3) @ Y(4) @ Y(5)"
+        },
+        {
+          "coefficient": -0.005410271570469055,
+          "operator": "X(0) @ Z(1) @ Z(2) @ Y(3) @ Y(4) @ X(5)"
+        },
+        {
+          "coefficient": -0.3093288609728464,
+          "operator": "Z(5)"
+        },
+        {
+          "coefficient": 0.05773690687062463,
+          "operator": "Z(0) @ Z(5)"
+        },
+        {
+          "coefficient": 0.005338174251381913,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(5)"
+        },
+        {
+          "coefficient": 0.005338174251381913,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(5)"
+        },
+        {
+          "coefficient": 0.05252459609532428,
+          "operator": "Z(1) @ Z(5)"
+        },
+        {
+          "coefficient": 0.005410271570469055,
+          "operator": "Y(1) @ X(2) @ X(4) @ Y(5)"
+        },
+        {
+          "coefficient": 0.005410271570469055,
+          "operator": "Y(1) @ Y(2) @ Y(4) @ Y(5)"
+        },
+        {
+          "coefficient": 0.005410271570469055,
+          "operator": "X(1) @ X(2) @ X(4) @ X(5)"
+        },
+        {
+          "coefficient": 0.005410271570469055,
+          "operator": "X(1) @ Y(2) @ Y(4) @ X(5)"
+        },
+        {
+          "coefficient": -7.209731908714182e-05,
+          "operator": "Y(1) @ Z(2) @ Y(3) @ Z(5)"
+        },
+        {
+          "coefficient": -7.209731908714182e-05,
+          "operator": "X(1) @ Z(2) @ X(3) @ Z(5)"
+        },
+        {
+          "coefficient": 0.01032931464315803,
+          "operator": "Y(2) @ X(3) @ X(4) @ Y(5)"
+        },
+        {
+          "coefficient": -0.01032931464315803,
+          "operator": "Y(2) @ Y(3) @ X(4) @ X(5)"
+        },
+        {
+          "coefficient": -0.01032931464315803,
+          "operator": "X(2) @ X(3) @ Y(4) @ Y(5)"
+        },
+        {
+          "coefficient": 0.01032931464315803,
+          "operator": "X(2) @ Y(3) @ Y(4) @ X(5)"
+        },
+        {
+          "coefficient": 0.069042552461387,
+          "operator": "Z(2) @ Z(5)"
+        },
+        {
+          "coefficient": 0.05871323781822897,
+          "operator": "Z(3) @ Z(5)"
+        },
+        {
+          "coefficient": 0.07823636352122487,
+          "operator": "Z(4) @ Z(5)"
+        },
+        {
+          "coefficient": -0.3093288609729633,
+          "operator": "Z(6)"
+        },
+        {
+          "coefficient": 0.052524596095348625,
+          "operator": "Z(0) @ Z(6)"
+        },
+        {
+          "coefficient": -7.209731908717305e-05,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(6)"
+        },
+        {
+          "coefficient": -7.209731908717305e-05,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(6)"
+        },
+        {
+          "coefficient": 0.05773690687065139,
+          "operator": "Z(1) @ Z(6)"
+        },
+        {
+          "coefficient": 0.005338174251384392,
+          "operator": "Y(1) @ Z(2) @ Y(3) @ Z(6)"
+        },
+        {
+          "coefficient": 0.005338174251384392,
+          "operator": "X(1) @ Z(2) @ X(3) @ Z(6)"
+        },
+        {
+          "coefficient": 0.0587132378182562,
+          "operator": "Z(2) @ Z(6)"
+        },
+        {
+          "coefficient": 0.06904255246141902,
+          "operator": "Z(3) @ Z(6)"
+        },
+        {
+          "coefficient": 0.06558451169149113,
+          "operator": "Z(4) @ Z(6)"
+        },
+        {
+          "coefficient": 0.06980179563474778,
+          "operator": "Z(5) @ Z(6)"
+        },
+        {
+          "coefficient": 0.005212310775302761,
+          "operator": "Y(0) @ X(1) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.005212310775302761,
+          "operator": "Y(0) @ Y(1) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.005212310775302761,
+          "operator": "X(0) @ X(1) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": 0.005212310775302761,
+          "operator": "X(0) @ Y(1) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.005410271570471565,
+          "operator": "Y(0) @ Z(1) @ Z(2) @ X(3) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": 0.005410271570471565,
+          "operator": "Y(0) @ Z(1) @ Z(2) @ Y(3) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": 0.005410271570471565,
+          "operator": "X(0) @ Z(1) @ Z(2) @ X(3) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.005410271570471565,
+          "operator": "X(0) @ Z(1) @ Z(2) @ Y(3) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.3093288609729633,
+          "operator": "Z(7)"
+        },
+        {
+          "coefficient": 0.05773690687065139,
+          "operator": "Z(0) @ Z(7)"
+        },
+        {
+          "coefficient": 0.005338174251384392,
+          "operator": "Y(0) @ Z(1) @ Y(2) @ Z(7)"
+        },
+        {
+          "coefficient": 0.005338174251384392,
+          "operator": "X(0) @ Z(1) @ X(2) @ Z(7)"
+        },
+        {
+          "coefficient": 0.052524596095348625,
+          "operator": "Z(1) @ Z(7)"
+        },
+        {
+          "coefficient": 0.005410271570471565,
+          "operator": "Y(1) @ X(2) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": 0.005410271570471565,
+          "operator": "Y(1) @ Y(2) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": 0.005410271570471565,
+          "operator": "X(1) @ X(2) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": 0.005410271570471565,
+          "operator": "X(1) @ Y(2) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": -7.209731908717305e-05,
+          "operator": "Y(1) @ Z(2) @ Y(3) @ Z(7)"
+        },
+        {
+          "coefficient": -7.209731908717305e-05,
+          "operator": "X(1) @ Z(2) @ X(3) @ Z(7)"
+        },
+        {
+          "coefficient": 0.010329314643162814,
+          "operator": "Y(2) @ X(3) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.010329314643162814,
+          "operator": "Y(2) @ Y(3) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.010329314643162814,
+          "operator": "X(2) @ X(3) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": 0.010329314643162814,
+          "operator": "X(2) @ Y(3) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": 0.06904255246141902,
+          "operator": "Z(2) @ Z(7)"
+        },
+        {
+          "coefficient": 0.0587132378182562,
+          "operator": "Z(3) @ Z(7)"
+        },
+        {
+          "coefficient": 0.0042172839432566556,
+          "operator": "Y(4) @ X(5) @ X(6) @ Y(7)"
+        },
+        {
+          "coefficient": -0.0042172839432566556,
+          "operator": "Y(4) @ Y(5) @ X(6) @ X(7)"
+        },
+        {
+          "coefficient": -0.0042172839432566556,
+          "operator": "X(4) @ X(5) @ Y(6) @ Y(7)"
+        },
+        {
+          "coefficient": 0.0042172839432566556,
+          "operator": "X(4) @ Y(5) @ Y(6) @ X(7)"
+        },
+        {
+          "coefficient": 0.06980179563474778,
+          "operator": "Z(4) @ Z(7)"
+        },
+        {
+          "coefficient": 0.06558451169149113,
+          "operator": "Z(5) @ Z(7)"
+        },
+        {
+          "coefficient": 0.07823636352129738,
+          "operator": "Z(6) @ Z(7)"
+        }
+      ],
+      "single_excitations": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          7
+        ]
+      ],
+      "double_excitations": [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          0,
+          1,
+          2,
+          5
+        ],
+        [
+          0,
+          1,
+          2,
+          7
+        ],
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        [
+          0,
+          1,
+          4,
+          7
+        ],
+        [
+          0,
+          1,
+          5,
+          6
+        ],
+        [
+          0,
+          1,
+          6,
+          7
+        ]
+      ],
+      "hartree_fock_energy": -7.770873708488873,
+      "exact_ground_state_energy": -7.774848264256319,
+      "vqe_ground_state_energy": -7.774848264256293,
+      "absolute_error_hartree": 2.5757174171303632e-14,
+      "chemical_accuracy_threshold": 0.0016,
+      "chemical_accuracy_pass": true,
+      "selected_layers": 1,
+      "selected_parameters": 15,
+      "vqe_runtime_seconds": 0.7065839120004966,
+      "total_runtime_seconds": 1.7149419910001598,
+      "optimization_attempts": [
+        {
+          "layers": 1,
+          "parameters": 15,
+          "initial_energy_hartree": -7.770873708488873,
+          "energy_hartree": -7.774848264256293,
+          "absolute_error_hartree": 2.5757174171303632e-14,
+          "chemical_accuracy_pass": true,
+          "optimizer_success": true,
+          "optimizer_message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+          "optimizer_iterations": 8,
+          "objective_evaluations": 10,
+          "state_norm": 1.0000000000000002,
+          "state_sector_leakage": 0.0,
+          "energy_reconstruction_error": 0.0,
+          "optimal_parameters": [
+            -0.12933004878870946,
+            0.0,
+            0.0,
+            0.12933004878870782,
+            0.0,
+            0.0,
+            0.15114972129733056,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.06647772917784672,
+            0.0,
+            0.0,
+            0.06651440814261153
+          ],
+          "optimization_history": [
+            {
+              "evaluation": 1,
+              "energy_hartree": -7.770873708488873,
+              "gradient_norm": 0.04375651394262912
+            },
+            {
+              "evaluation": 2,
+              "energy_hartree": -7.670888880014065,
+              "gradient_norm": 0.22763320789850744
+            },
+            {
+              "evaluation": 3,
+              "energy_hartree": -7.773977109446815,
+              "gradient_norm": 0.009235171340501998
+            },
+            {
+              "evaluation": 4,
+              "energy_hartree": -7.77423668728129,
+              "gradient_norm": 0.007754075197480339
+            },
+            {
+              "evaluation": 5,
+              "energy_hartree": -7.774804742533092,
+              "gradient_norm": 0.00517534844140822
+            },
+            {
+              "evaluation": 6,
+              "energy_hartree": -7.774833310416373,
+              "gradient_norm": 0.00273030429718358
+            },
+            {
+              "evaluation": 7,
+              "energy_hartree": -7.7748470880206515,
+              "gradient_norm": 0.0007209195507617491
+            },
+            {
+              "evaluation": 8,
+              "energy_hartree": -7.77484825001612,
+              "gradient_norm": 8.237247579578216e-05
+            },
+            {
+              "evaluation": 9,
+              "energy_hartree": -7.774848264213185,
+              "gradient_norm": 4.7298048618244415e-06
+            },
+            {
+              "evaluation": 10,
+              "energy_hartree": -7.774848264256293,
+              "gradient_norm": 1.1844671500922558e-07
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

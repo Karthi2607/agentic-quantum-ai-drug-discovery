@@ -1,0 +1,187 @@
+# Portfolio local development configuration.
+# Required passwords must be set in .env. Published ports bind to loopback.
+# Fixed container names and GPU settings are preserved; do not run alongside the original stack.
+services:
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: qdd_postgres
+    environment:
+      POSTGRES_DB:       ${POSTGRES_DB:-drugdiscovery}
+      POSTGRES_USER:     ${POSTGRES_USER:-admin}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-admin} -d ${POSTGRES_DB:-drugdiscovery}"]
+      interval: 10s
+      timeout:  5s
+      retries:  5
+      start_period: 15s
+    networks: [qdd_net]
+
+  neo4j:
+    image: neo4j:5.23-community
+    container_name: qdd_neo4j
+    environment:
+      NEO4J_AUTH: ${NEO4J_USER:-neo4j}/${NEO4J_PASSWORD:?Set NEO4J_PASSWORD in .env}
+      NEO4J_PLUGINS: '["apoc"]'
+      NEO4J_dbms_memory_heap_max__size: 2G
+      NEO4J_dbms_memory_pagecache_size: 1G
+    volumes:
+      - neo4j_data:/data
+      - neo4j_logs:/logs
+    ports:
+      - "127.0.0.1:7474:7474"
+      - "127.0.0.1:7687:7687"
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://localhost:7474 || exit 1"]
+      interval: 20s
+      timeout:  10s
+      retries:  10
+      start_period: 60s
+    networks: [qdd_net]
+
+  redis:
+    image: redis:7-alpine
+    container_name: qdd_redis
+    ports:
+      - "127.0.0.1:6379:6379"
+    volumes:
+      - redis_data:/data
+    command: redis-server --save 60 1 --loglevel warning
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout:  5s
+      retries:  5
+    networks: [qdd_net]
+
+  mlflow:
+    image: ghcr.io/mlflow/mlflow:v2.16.2
+    container_name: qdd_mlflow
+
+    ports:
+      - "127.0.0.1:5000:5000"
+
+    volumes:
+      - ./mlruns:/mlruns
+
+    command: >
+      mlflow server
+      --backend-store-uri sqlite:////mlruns/mlflow.db
+      --default-artifact-root /mlruns/artifacts
+      --host 0.0.0.0
+      --port 5000
+
+
+
+    networks:
+      - qdd_net
+
+  backend:
+    gpus: all
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: qdd_backend
+    env_file: .env
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./backend:/app
+      - ./reports:/app/reports
+      - ./checkpoints:/app/checkpoints
+      - ./mlruns:/app/mlruns
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      neo4j:
+        condition: service_healthy
+    command: uvicorn api.main:app --host 0.0.0.0 --port 8000 --reload
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "curl -sf http://localhost:8000/health/live || exit 1"]
+      interval: 30s
+      timeout:  10s
+      retries:  3
+      start_period: 30s
+    networks: [qdd_net]
+
+  worker:
+    gpus: all
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: qdd_worker
+    env_file: .env
+    command: python -m workers.worker
+    volumes:
+      - ./backend:/app
+      - ./reports:/app/reports
+      - ./checkpoints:/app/checkpoints
+      - ./mlruns:/app/mlruns
+    depends_on:
+      redis:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+    networks: [qdd_net]
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: qdd_frontend
+    ports:
+      - "127.0.0.1:3000:80"
+    depends_on:
+      - backend
+    networks: [qdd_net]
+
+  prometheus:
+    image: prom/prometheus:v2.54.1
+    container_name: qdd_prometheus
+    ports:
+      - "127.0.0.1:9090:9090"
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus_data:/prometheus
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --storage.tsdb.retention.time=15d
+    networks: [qdd_net]
+
+  grafana:
+    image: grafana/grafana:11.2.2
+    container_name: qdd_grafana
+    ports:
+      - "127.0.0.1:3001:3000"
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_PASSWORD:?Set GRAFANA_PASSWORD in .env}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+    depends_on:
+      - prometheus
+    networks: [qdd_net]
+
+volumes:
+  postgres_data:
+  neo4j_data:
+  neo4j_logs:
+  redis_data:
+  prometheus_data:
+  grafana_data:
+
+networks:
+  qdd_net:
+    driver: bridge
+
+

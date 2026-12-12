@@ -1,0 +1,867 @@
+{
+  "schema": "qdd_tox21_paired_ablation_v2",
+  "status": "complete",
+  "scope": "same_reconstructed_splits_not_new_blind_holdout",
+  "previous_summary_sha256": "e2fb1f04b58bc70c4bb391490bb868481a5e52979866c3de5f97e854ad59db5f",
+  "runs": [
+    {
+      "seed": 42,
+      "loss": "equal_task_mean_observed_only_BCE_unweighted",
+      "best_epoch": 32,
+      "epochs": 42,
+      "validation": {
+        "macro_roc_auc": 0.7771958625835739,
+        "macro_average_precision": 0.3524710901111552,
+        "macro_brier": 0.07645298103604993
+      },
+      "test": {
+        "macro_roc_auc": 0.7492594575415233,
+        "macro_average_precision": 0.3120024742212209,
+        "macro_brier": 0.07605078755042677
+      },
+      "endpoints": {
+        "NR-AR": {
+          "n": 713,
+          "positives": 27,
+          "negatives": 686,
+          "prevalence": 0.037868162692847124,
+          "roc_auc": 0.7310225677572617,
+          "average_precision": 0.2932606206686236,
+          "brier": 0.03434334547972296
+        },
+        "NR-AR-LBD": {
+          "n": 622,
+          "positives": 19,
+          "negatives": 603,
+          "prevalence": 0.03054662379421222,
+          "roc_auc": 0.7282010997643362,
+          "average_precision": 0.21594533090614207,
+          "brier": 0.03189641554857017
+        },
+        "NR-AhR": {
+          "n": 627,
+          "positives": 92,
+          "negatives": 535,
+          "prevalence": 0.1467304625199362,
+          "roc_auc": 0.8143234457537586,
+          "average_precision": 0.4398069604593655,
+          "brier": 0.10363021305886291
+        },
+        "NR-Aromatase": {
+          "n": 521,
+          "positives": 47,
+          "negatives": 474,
+          "prevalence": 0.09021113243761997,
+          "roc_auc": 0.7764161953496723,
+          "average_precision": 0.36347868794067134,
+          "brier": 0.07459110735755518
+        },
+        "NR-ER": {
+          "n": 552,
+          "positives": 70,
+          "negatives": 482,
+          "prevalence": 0.12681159420289856,
+          "roc_auc": 0.7135743924125667,
+          "average_precision": 0.32002120355526,
+          "brier": 0.10143031111437989
+        },
+        "NR-ER-LBD": {
+          "n": 651,
+          "positives": 21,
+          "negatives": 630,
+          "prevalence": 0.03225806451612903,
+          "roc_auc": 0.7525321239606954,
+          "average_precision": 0.2190320321941118,
+          "brier": 0.03493239499335109
+        },
+        "NR-PPAR-gamma": {
+          "n": 573,
+          "positives": 22,
+          "negatives": 551,
+          "prevalence": 0.038394415357766144,
+          "roc_auc": 0.7146510476819006,
+          "average_precision": 0.10663966735979673,
+          "brier": 0.040390376564919596
+        },
+        "SR-ARE": {
+          "n": 480,
+          "positives": 118,
+          "negatives": 362,
+          "prevalence": 0.24583333333333332,
+          "roc_auc": 0.7294222305459311,
+          "average_precision": 0.4806060332078293,
+          "brier": 0.16195232975252782
+        },
+        "SR-ATAD5": {
+          "n": 670,
+          "positives": 33,
+          "negatives": 637,
+          "prevalence": 0.049253731343283584,
+          "roc_auc": 0.7233242947528661,
+          "average_precision": 0.16092721421305806,
+          "brier": 0.047930928036774005
+        },
+        "SR-HSE": {
+          "n": 571,
+          "positives": 47,
+          "negatives": 524,
+          "prevalence": 0.08231173380035026,
+          "roc_auc": 0.7473201234367387,
+          "average_precision": 0.3576843519266626,
+          "brier": 0.06488698272913292
+        },
+        "SR-MMP": {
+          "n": 518,
+          "positives": 96,
+          "negatives": 422,
+          "prevalence": 0.18532818532818532,
+          "roc_auc": 0.8354808451816746,
+          "average_precision": 0.5009412621790511,
+          "brier": 0.12284713007992691
+        },
+        "SR-p53": {
+          "n": 628,
+          "positives": 72,
+          "negatives": 556,
+          "prevalence": 0.11464968152866242,
+          "roc_auc": 0.7248451239008793,
+          "average_precision": 0.28568632604407884,
+          "brier": 0.09377791588939782
+        }
+      },
+      "checkpoint_path": "/app/checkpoints/tox21_masked_v2/20261206T181023_332283Z/best.pt",
+      "checkpoint_sha256": "525aea184cae125d84c2f27278e4c2f141fa656ffdcbcfeeebe4aff89724fa0f",
+      "run_directory": "/app/checkpoints/tox21_masked_v2/20261206T181023_332283Z"
+    },
+    {
+      "seed": 7,
+      "loss": "equal_task_mean_observed_only_BCE_unweighted",
+      "best_epoch": 37,
+      "epochs": 47,
+      "validation": {
+        "macro_roc_auc": 0.7751079476547776,
+        "macro_average_precision": 0.3608155534773536,
+        "macro_brier": 0.07616128020455867
+      },
+      "test": {
+        "macro_roc_auc": 0.753635180951241,
+        "macro_average_precision": 0.3317815122832757,
+        "macro_brier": 0.07523507556549187
+      },
+      "endpoints": {
+        "NR-AR": {
+          "n": 713,
+          "positives": 27,
+          "negatives": 686,
+          "prevalence": 0.037868162692847124,
+          "roc_auc": 0.7270813087139617,
+          "average_precision": 0.3920762787949835,
+          "brier": 0.028864144598192247
+        },
+        "NR-AR-LBD": {
+          "n": 622,
+          "positives": 19,
+          "negatives": 603,
+          "prevalence": 0.03054662379421222,
+          "roc_auc": 0.7759448372174217,
+          "average_precision": 0.3231586247077282,
+          "brier": 0.02898114429118286
+        },
+        "NR-AhR": {
+          "n": 627,
+          "positives": 92,
+          "negatives": 535,
+          "prevalence": 0.1467304625199362,
+          "roc_auc": 0.83449817147501,
+          "average_precision": 0.4890596134321663,
+          "brier": 0.10080852204924486
+        },
+        "NR-Aromatase": {
+          "n": 521,
+          "positives": 47,
+          "negatives": 474,
+          "prevalence": 0.09021113243761997,
+          "roc_auc": 0.7553640362689649,
+          "average_precision": 0.31711900808823995,
+          "brier": 0.08137078131203818
+        },
+        "NR-ER": {
+          "n": 552,
+          "positives": 70,
+          "negatives": 482,
+          "prevalence": 0.12681159420289856,
+          "roc_auc": 0.7030823947836397,
+          "average_precision": 0.32888804646770464,
+          "brier": 0.10166001689165764
+        },
+        "NR-ER-LBD": {
+          "n": 651,
+          "positives": 21,
+          "negatives": 630,
+          "prevalence": 0.03225806451612903,
+          "roc_auc": 0.7656084656084656,
+          "average_precision": 0.202338738661172,
+          "brier": 0.03264010376951874
+        },
+        "NR-PPAR-gamma": {
+          "n": 573,
+          "positives": 22,
+          "negatives": 551,
+          "prevalence": 0.038394415357766144,
+          "roc_auc": 0.6959247648902821,
+          "average_precision": 0.10159592875644344,
+          "brier": 0.04017465785127013
+        },
+        "SR-ARE": {
+          "n": 480,
+          "positives": 118,
+          "negatives": 362,
+          "prevalence": 0.24583333333333332,
+          "roc_auc": 0.7363283078939976,
+          "average_precision": 0.5004699450929733,
+          "brier": 0.15918753486254855
+        },
+        "SR-ATAD5": {
+          "n": 670,
+          "positives": 33,
+          "negatives": 637,
+          "prevalence": 0.049253731343283584,
+          "roc_auc": 0.7175205746634319,
+          "average_precision": 0.19584510921978382,
+          "brier": 0.046805896593765085
+        },
+        "SR-HSE": {
+          "n": 571,
+          "positives": 47,
+          "negatives": 524,
+          "prevalence": 0.08231173380035026,
+          "roc_auc": 0.7608007146337502,
+          "average_precision": 0.32583196506914086,
+          "brier": 0.06659101235592295
+        },
+        "SR-MMP": {
+          "n": 518,
+          "positives": 96,
+          "negatives": 422,
+          "prevalence": 0.18532818532818532,
+          "roc_auc": 0.8416024881516587,
+          "average_precision": 0.5259327986413838,
+          "brier": 0.12068564265518085
+        },
+        "SR-p53": {
+          "n": 628,
+          "positives": 72,
+          "negatives": 556,
+          "prevalence": 0.11464968152866242,
+          "roc_auc": 0.7298661071143085,
+          "average_precision": 0.2790620904675884,
+          "brier": 0.09505144955538035
+        }
+      },
+      "checkpoint_path": "/app/checkpoints/tox21_replication_v1/masked_seed7_20261206T181734_507808Z/best.pt",
+      "checkpoint_sha256": "7c7e89b00a9daefdc7c4a198d7ec901cc924329567a41a37f96004ed1d6b9fe2",
+      "run_directory": "/app/checkpoints/tox21_replication_v1/masked_seed7_20261206T181734_507808Z"
+    },
+    {
+      "seed": 123,
+      "loss": "equal_task_mean_observed_only_BCE_unweighted",
+      "best_epoch": 33,
+      "epochs": 43,
+      "validation": {
+        "macro_roc_auc": 0.7651658206873636,
+        "macro_average_precision": 0.33269863483193224,
+        "macro_brier": 0.07983470155512451
+      },
+      "test": {
+        "macro_roc_auc": 0.7536048818054825,
+        "macro_average_precision": 0.3174957887017018,
+        "macro_brier": 0.07664404639288218
+      },
+      "endpoints": {
+        "NR-AR": {
+          "n": 713,
+          "positives": 27,
+          "negatives": 686,
+          "prevalence": 0.037868162692847124,
+          "roc_auc": 0.7551020408163265,
+          "average_precision": 0.421781172821154,
+          "brier": 0.02914738862398482
+        },
+        "NR-AR-LBD": {
+          "n": 622,
+          "positives": 19,
+          "negatives": 603,
+          "prevalence": 0.03054662379421222,
+          "roc_auc": 0.8270053242559134,
+          "average_precision": 0.324172287372061,
+          "brier": 0.027482974537365906
+        },
+        "NR-AhR": {
+          "n": 627,
+          "positives": 92,
+          "negatives": 535,
+          "prevalence": 0.1467304625199362,
+          "roc_auc": 0.809508329947176,
+          "average_precision": 0.44806768073782216,
+          "brier": 0.10421104900551781
+        },
+        "NR-Aromatase": {
+          "n": 521,
+          "positives": 47,
+          "negatives": 474,
+          "prevalence": 0.09021113243761997,
+          "roc_auc": 0.7691893347697281,
+          "average_precision": 0.29210529010885905,
+          "brier": 0.07407814109080679
+        },
+        "NR-ER": {
+          "n": 552,
+          "positives": 70,
+          "negatives": 482,
+          "prevalence": 0.12681159420289856,
+          "roc_auc": 0.6879964433906343,
+          "average_precision": 0.3289408262564859,
+          "brier": 0.10145569035671033
+        },
+        "NR-ER-LBD": {
+          "n": 651,
+          "positives": 21,
+          "negatives": 630,
+          "prevalence": 0.03225806451612903,
+          "roc_auc": 0.7445956160241874,
+          "average_precision": 0.18535681188920822,
+          "brier": 0.03467355754761246
+        },
+        "NR-PPAR-gamma": {
+          "n": 573,
+          "positives": 22,
+          "negatives": 551,
+          "prevalence": 0.038394415357766144,
+          "roc_auc": 0.690232634878733,
+          "average_precision": 0.0983271911753983,
+          "brier": 0.039610386193605664
+        },
+        "SR-ARE": {
+          "n": 480,
+          "positives": 118,
+          "negatives": 362,
+          "prevalence": 0.24583333333333332,
+          "roc_auc": 0.7332147204794457,
+          "average_precision": 0.5059957566414581,
+          "brier": 0.16304764843814581
+        },
+        "SR-ATAD5": {
+          "n": 670,
+          "positives": 33,
+          "negatives": 637,
+          "prevalence": 0.049253731343283584,
+          "roc_auc": 0.7309357309357308,
+          "average_precision": 0.16716025395382966,
+          "brier": 0.04637098211818598
+        },
+        "SR-HSE": {
+          "n": 571,
+          "positives": 47,
+          "negatives": 524,
+          "prevalence": 0.08231173380035026,
+          "roc_auc": 0.7426100373558551,
+          "average_precision": 0.2855112606088514,
+          "brier": 0.06962743145574181
+        },
+        "SR-MMP": {
+          "n": 518,
+          "positives": 96,
+          "negatives": 422,
+          "prevalence": 0.18532818532818532,
+          "roc_auc": 0.8220280410742496,
+          "average_precision": 0.4944677223037013,
+          "brier": 0.13073558022429643
+        },
+        "SR-p53": {
+          "n": 628,
+          "positives": 72,
+          "negatives": 556,
+          "prevalence": 0.11464968152866242,
+          "roc_auc": 0.7308403277378097,
+          "average_precision": 0.25806321055159276,
+          "brier": 0.0992877271226122
+        }
+      },
+      "checkpoint_path": "/app/checkpoints/tox21_replication_v1/masked_seed123_20261206T182111_152451Z/best.pt",
+      "checkpoint_sha256": "beec531955bc04f7cb568ae73b73a98c5d7f89b925125696495344b2b56a36df",
+      "run_directory": "/app/checkpoints/tox21_replication_v1/masked_seed123_20261206T182111_152451Z"
+    },
+    {
+      "seed": 42,
+      "loss": "equal_task_mean_finite_only_BCE_unweighted",
+      "best_epoch": 44,
+      "epochs": 50,
+      "validation": {
+        "macro_roc_auc": 0.7694935588394499,
+        "macro_average_precision": 0.3606726072089786,
+        "macro_brier": 0.07998248356639749
+      },
+      "test": {
+        "macro_roc_auc": 0.7538542812076834,
+        "macro_average_precision": 0.3347689129157412,
+        "macro_brier": 0.07817758573372428
+      },
+      "endpoints": {
+        "NR-AR": {
+          "n": 713,
+          "positives": 27,
+          "negatives": 686,
+          "prevalence": 0.037868162692847124,
+          "roc_auc": 0.7912212504049239,
+          "average_precision": 0.34232607715089974,
+          "brier": 0.03023374338142542
+        },
+        "NR-AR-LBD": {
+          "n": 622,
+          "positives": 19,
+          "negatives": 603,
+          "prevalence": 0.03054662379421222,
+          "roc_auc": 0.7802216985249193,
+          "average_precision": 0.36841634104233945,
+          "brier": 0.024705243175026786
+        },
+        "NR-AhR": {
+          "n": 627,
+          "positives": 92,
+          "negatives": 535,
+          "prevalence": 0.1467304625199362,
+          "roc_auc": 0.8179601787891101,
+          "average_precision": 0.4436032215687415,
+          "brier": 0.10820156401304588
+        },
+        "NR-Aromatase": {
+          "n": 521,
+          "positives": 47,
+          "negatives": 474,
+          "prevalence": 0.09021113243761997,
+          "roc_auc": 0.7805458299667833,
+          "average_precision": 0.4215611114639332,
+          "brier": 0.07065548440796961
+        },
+        "NR-ER": {
+          "n": 552,
+          "positives": 70,
+          "negatives": 482,
+          "prevalence": 0.12681159420289856,
+          "roc_auc": 0.7142857142857142,
+          "average_precision": 0.34577337232399524,
+          "brier": 0.10152688348130354
+        },
+        "NR-ER-LBD": {
+          "n": 651,
+          "positives": 21,
+          "negatives": 630,
+          "prevalence": 0.03225806451612903,
+          "roc_auc": 0.7315192743764172,
+          "average_precision": 0.19841816151529226,
+          "brier": 0.029797050622588972
+        },
+        "NR-PPAR-gamma": {
+          "n": 573,
+          "positives": 22,
+          "negatives": 551,
+          "prevalence": 0.038394415357766144,
+          "roc_auc": 0.7196832205906616,
+          "average_precision": 0.11637333859190148,
+          "brier": 0.037458046623858716
+        },
+        "SR-ARE": {
+          "n": 480,
+          "positives": 118,
+          "negatives": 362,
+          "prevalence": 0.24583333333333332,
+          "roc_auc": 0.6889924150201332,
+          "average_precision": 0.4485829591095516,
+          "brier": 0.19306788741684164
+        },
+        "SR-ATAD5": {
+          "n": 670,
+          "positives": 33,
+          "negatives": 637,
+          "prevalence": 0.049253731343283584,
+          "roc_auc": 0.7218495789924361,
+          "average_precision": 0.1756841012165387,
+          "brier": 0.04564101396954652
+        },
+        "SR-HSE": {
+          "n": 571,
+          "positives": 47,
+          "negatives": 524,
+          "prevalence": 0.08231173380035026,
+          "roc_auc": 0.7432597044014944,
+          "average_precision": 0.36057988150956594,
+          "brier": 0.06640571597370917
+        },
+        "SR-MMP": {
+          "n": 518,
+          "positives": 96,
+          "negatives": 422,
+          "prevalence": 0.18532818532818532,
+          "roc_auc": 0.8410100710900473,
+          "average_precision": 0.5133924645392115,
+          "brier": 0.130559759306857
+        },
+        "SR-p53": {
+          "n": 628,
+          "positives": 72,
+          "negatives": 556,
+          "prevalence": 0.11464968152866242,
+          "roc_auc": 0.7157024380495604,
+          "average_precision": 0.2825159249569237,
+          "brier": 0.09987863643251815
+        }
+      },
+      "checkpoint_path": "/app/checkpoints/tox21_replication_v1/finite_only_seed42_20261206T182432_216346Z/best.pt",
+      "checkpoint_sha256": "b746a925de7fe9a492a4444919ca6e06d2844308a189afaf41eb488b780147cc",
+      "run_directory": "/app/checkpoints/tox21_replication_v1/finite_only_seed42_20261206T182432_216346Z"
+    },
+    {
+      "seed": 7,
+      "loss": "equal_task_mean_finite_only_BCE_unweighted",
+      "best_epoch": 19,
+      "epochs": 29,
+      "validation": {
+        "macro_roc_auc": 0.7643034704537991,
+        "macro_average_precision": 0.35075322037435397,
+        "macro_brier": 0.08193896566634444
+      },
+      "test": {
+        "macro_roc_auc": 0.7434252901964449,
+        "macro_average_precision": 0.30031482000834403,
+        "macro_brier": 0.08109423006810683
+      },
+      "endpoints": {
+        "NR-AR": {
+          "n": 713,
+          "positives": 27,
+          "negatives": 686,
+          "prevalence": 0.037868162692847124,
+          "roc_auc": 0.7446280099341324,
+          "average_precision": 0.4082789542018598,
+          "brier": 0.027395839774190814
+        },
+        "NR-AR-LBD": {
+          "n": 622,
+          "positives": 19,
+          "negatives": 603,
+          "prevalence": 0.03054662379421222,
+          "roc_auc": 0.7616304442698787,
+          "average_precision": 0.34715388496447536,
+          "brier": 0.026330398379152443
+        },
+        "NR-AhR": {
+          "n": 627,
+          "positives": 92,
+          "negatives": 535,
+          "prevalence": 0.1467304625199362,
+          "roc_auc": 0.8248273059731817,
+          "average_precision": 0.43810979179778825,
+          "brier": 0.10753767825290687
+        },
+        "NR-Aromatase": {
+          "n": 521,
+          "positives": 47,
+          "negatives": 474,
+          "prevalence": 0.09021113243761997,
+          "roc_auc": 0.7685609121106023,
+          "average_precision": 0.2645239680801424,
+          "brier": 0.07786553545538691
+        },
+        "NR-ER": {
+          "n": 552,
+          "positives": 70,
+          "negatives": 482,
+          "prevalence": 0.12681159420289856,
+          "roc_auc": 0.6697095435684648,
+          "average_precision": 0.30274365345573295,
+          "brier": 0.10208176153155239
+        },
+        "NR-ER-LBD": {
+          "n": 651,
+          "positives": 21,
+          "negatives": 630,
+          "prevalence": 0.03225806451612903,
+          "roc_auc": 0.7511715797430083,
+          "average_precision": 0.16693088547620907,
+          "brier": 0.03278544987675177
+        },
+        "NR-PPAR-gamma": {
+          "n": 573,
+          "positives": 22,
+          "negatives": 551,
+          "prevalence": 0.038394415357766144,
+          "roc_auc": 0.7136611120277182,
+          "average_precision": 0.09789401156430119,
+          "brier": 0.037216494956439194
+        },
+        "SR-ARE": {
+          "n": 480,
+          "positives": 118,
+          "negatives": 362,
+          "prevalence": 0.24583333333333332,
+          "roc_auc": 0.6882432812061055,
+          "average_precision": 0.45131037704848437,
+          "brier": 0.1959456523113133
+        },
+        "SR-ATAD5": {
+          "n": 670,
+          "positives": 33,
+          "negatives": 637,
+          "prevalence": 0.049253731343283584,
+          "roc_auc": 0.7219447219447219,
+          "average_precision": 0.16425746567029997,
+          "brier": 0.04531598082374137
+        },
+        "SR-HSE": {
+          "n": 571,
+          "positives": 47,
+          "negatives": 524,
+          "prevalence": 0.08231173380035026,
+          "roc_auc": 0.73355530290726,
+          "average_precision": 0.2435131921359703,
+          "brier": 0.07576469509087663
+        },
+        "SR-MMP": {
+          "n": 518,
+          "positives": 96,
+          "negatives": 422,
+          "prevalence": 0.18532818532818532,
+          "roc_auc": 0.8307661927330174,
+          "average_precision": 0.45558443544412813,
+          "brier": 0.14305817404004836
+        },
+        "SR-p53": {
+          "n": 628,
+          "positives": 72,
+          "negatives": 556,
+          "prevalence": 0.11464968152866242,
+          "roc_auc": 0.7124050759392486,
+          "average_precision": 0.2634772202607361,
+          "brier": 0.10183310032492202
+        }
+      },
+      "checkpoint_path": "/app/checkpoints/tox21_paired_ablation_v2/finite_only_seed7_20261206T183241_049004Z/best.pt",
+      "checkpoint_sha256": "34e1d9858667b1802a710dd892b3c7e369d844a51efae3f08977455bc4081c87",
+      "run_directory": "/app/checkpoints/tox21_paired_ablation_v2/finite_only_seed7_20261206T183241_049004Z"
+    },
+    {
+      "seed": 123,
+      "loss": "equal_task_mean_finite_only_BCE_unweighted",
+      "best_epoch": 20,
+      "epochs": 30,
+      "validation": {
+        "macro_roc_auc": 0.7585256636799981,
+        "macro_average_precision": 0.34003883110595073,
+        "macro_brier": 0.0780595812968697
+      },
+      "test": {
+        "macro_roc_auc": 0.752042723635571,
+        "macro_average_precision": 0.3086175865980285,
+        "macro_brier": 0.07609686757961957
+      },
+      "endpoints": {
+        "NR-AR": {
+          "n": 713,
+          "positives": 27,
+          "negatives": 686,
+          "prevalence": 0.037868162692847124,
+          "roc_auc": 0.7293488824101069,
+          "average_precision": 0.41280411809836687,
+          "brier": 0.030667261529774864
+        },
+        "NR-AR-LBD": {
+          "n": 622,
+          "positives": 19,
+          "negatives": 603,
+          "prevalence": 0.03054662379421222,
+          "roc_auc": 0.8262197783014751,
+          "average_precision": 0.38064561547864056,
+          "brier": 0.025938097076219874
+        },
+        "NR-AhR": {
+          "n": 627,
+          "positives": 92,
+          "negatives": 535,
+          "prevalence": 0.1467304625199362,
+          "roc_auc": 0.8031084924827305,
+          "average_precision": 0.4409329054970236,
+          "brier": 0.10377637918629377
+        },
+        "NR-Aromatase": {
+          "n": 521,
+          "positives": 47,
+          "negatives": 474,
+          "prevalence": 0.09021113243761997,
+          "roc_auc": 0.7474189783643056,
+          "average_precision": 0.2768741206275208,
+          "brier": 0.07462947392623805
+        },
+        "NR-ER": {
+          "n": 552,
+          "positives": 70,
+          "negatives": 482,
+          "prevalence": 0.12681159420289856,
+          "roc_auc": 0.7176644931831654,
+          "average_precision": 0.3460025911100348,
+          "brier": 0.09891438571161304
+        },
+        "NR-ER-LBD": {
+          "n": 651,
+          "positives": 21,
+          "negatives": 630,
+          "prevalence": 0.03225806451612903,
+          "roc_auc": 0.7536659108087679,
+          "average_precision": 0.1974769496250063,
+          "brier": 0.03194467163785476
+        },
+        "NR-PPAR-gamma": {
+          "n": 573,
+          "positives": 22,
+          "negatives": 551,
+          "prevalence": 0.038394415357766144,
+          "roc_auc": 0.7090414123082001,
+          "average_precision": 0.0942170892265063,
+          "brier": 0.03666318253580759
+        },
+        "SR-ARE": {
+          "n": 480,
+          "positives": 118,
+          "negatives": 362,
+          "prevalence": 0.24583333333333332,
+          "roc_auc": 0.6913568686206574,
+          "average_precision": 0.43927696190372906,
+          "brier": 0.17421223890666188
+        },
+        "SR-ATAD5": {
+          "n": 670,
+          "positives": 33,
+          "negatives": 637,
+          "prevalence": 0.049253731343283584,
+          "roc_auc": 0.7694686266114837,
+          "average_precision": 0.15049756964542546,
+          "brier": 0.045996734485138045
+        },
+        "SR-HSE": {
+          "n": 571,
+          "positives": 47,
+          "negatives": 524,
+          "prevalence": 0.08231173380035026,
+          "roc_auc": 0.7389962644144875,
+          "average_precision": 0.2626087653259522,
+          "brier": 0.06899701184392587
+        },
+        "SR-MMP": {
+          "n": 518,
+          "positives": 96,
+          "negatives": 422,
+          "prevalence": 0.18532818532818532,
+          "roc_auc": 0.8122037914691943,
+          "average_precision": 0.4591134261450746,
+          "brier": 0.12523918038485005
+        },
+        "SR-p53": {
+          "n": 628,
+          "positives": 72,
+          "negatives": 556,
+          "prevalence": 0.11464968152866242,
+          "roc_auc": 0.7260191846522782,
+          "average_precision": 0.2429609264930614,
+          "brier": 0.096183793731057
+        }
+      },
+      "checkpoint_path": "/app/checkpoints/tox21_paired_ablation_v2/finite_only_seed123_20261206T183505_020479Z/best.pt",
+      "checkpoint_sha256": "77fe74d9e778f1987e1ec58245b90b73748b4b76390618f85239a56818c243d2",
+      "run_directory": "/app/checkpoints/tox21_paired_ablation_v2/finite_only_seed123_20261206T183505_020479Z"
+    }
+  ],
+  "paired_differences": [
+    {
+      "seed": 42,
+      "masked_minus_finite_only": {
+        "validation": {
+          "macro_roc_auc": 0.007702303744123951,
+          "macro_average_precision": -0.008201517097823408,
+          "macro_brier": -0.0035295025303475613
+        },
+        "test": {
+          "macro_roc_auc": -0.004594823666160042,
+          "macro_average_precision": -0.022766438694520275,
+          "macro_brier": -0.0021267981832975152
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "masked_minus_finite_only": {
+        "validation": {
+          "macro_roc_auc": 0.010804477200978546,
+          "macro_average_precision": 0.010062333102999643,
+          "macro_brier": -0.005777685461785767
+        },
+        "test": {
+          "macro_roc_auc": 0.01020989075479617,
+          "macro_average_precision": 0.03146669227493165,
+          "macro_brier": -0.005859154502614955
+        }
+      }
+    },
+    {
+      "seed": 123,
+      "masked_minus_finite_only": {
+        "validation": {
+          "macro_roc_auc": 0.0066401570073655325,
+          "macro_average_precision": -0.007340196274018496,
+          "macro_brier": 0.0017751202582548115
+        },
+        "test": {
+          "macro_roc_auc": 0.001562158169911454,
+          "macro_average_precision": 0.008878202103673294,
+          "macro_brier": 0.0005471788132626054
+        }
+      }
+    }
+  ],
+  "paired_summary": {
+    "validation": {
+      "macro_roc_auc": {
+        "mean": 0.008382312650822676,
+        "sample_sd": 0.002163839123785657,
+        "n": 3
+      },
+      "macro_average_precision": {
+        "mean": -0.0018264600896140866,
+        "sample_sd": 0.010304999809458218,
+        "n": 3
+      },
+      "macro_brier": {
+        "mean": -0.002510689244626172,
+        "sample_sd": 0.003878105716008942,
+        "n": 3
+      }
+    },
+    "test": {
+      "macro_roc_auc": {
+        "mean": 0.0023924084195158604,
+        "sample_sd": 0.007437195632712866,
+        "n": 3
+      },
+      "macro_average_precision": {
+        "mean": 0.005859485228028223,
+        "sample_sd": 0.02724229455036616,
+        "n": 3
+      },
+      "macro_brier": {
+        "mean": -0.002479591290883288,
+        "sample_sd": 0.0032177047520089088,
+        "n": 3
+      }
+    }
+  },
+  "selection": "best_masked_validation_macro_roc_auc_only",
+  "note": "Training mask is the intended controlled factor; CUDA nondeterminism and validation-based stopping may affect results. No test-based model selection."
+}

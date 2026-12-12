@@ -1,0 +1,96 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Frontend
+node_modules/
+dist/
+build/
+.next/
+.vite/
+coverage/
+.npm/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Machine learning artifacts
+checkpoints/
+mlruns/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# Generated project artifacts
+/audit/
+/results/
+/reports/
+/quantum_diagnostics/
+/{backend/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+*.bak_*
+*.backup
+*.backup_*
+*.old
+
+# Database and Redis files
+*.db
+*.sqlite
+*.sqlite3
+*.rdb
+*.aof
+pgdata/
+redis_data/
+
+# Local Docker configurations
+/docker-compose.override.yml
+/compose.qdd-backend-rollout.*
+/compose.qdd-local-network.proposed.yaml
+
+# Unpublished research manuscript
+/PAPER.md
+
+# Portfolio-specific exclusions
+/backend/data/
+/backend/rag_store/
+/backend/results/
+/backend/reports/
+/backend/patch_*.py
+*.before*
+*.pre_*
+*.zip
+*.gz
+*.pkl
+*.index
